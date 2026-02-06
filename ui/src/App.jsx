@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import ChatRoom from "./components/ChatRoom";
 
 function App() {
   const [userName, setUsername] = useState("");
@@ -41,7 +42,7 @@ function App() {
           </button>
         </div>
       ) : (
-        <div>Joined</div>
+        <ChatRoom userName={userName} room={room} />
       )}
     </div>
   );
