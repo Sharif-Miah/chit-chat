@@ -18,7 +18,7 @@ function App() {
       {
         !joined ? (
           <div className="w-full max-w-md bg-white p-6 rounded shadow">
-            <h2 className="text-2xl font-bold mb-4 text-center">Join Chat Room</h2>
+            <h2 className="text-2xl font-bold mb-4 text-center">Join Chat (Room)</h2>
             <input
               type="text"
               placeholder="Username"
@@ -33,7 +33,7 @@ function App() {
               value={room}
               onChange={(e) => setRoom(e.target.value)}
               />
-              <button onClick={joinRoom} className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Join Room</button>
+              <button onClick={joinRoom} className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Join The Room</button>
           </div>
         ) : ( <ChatRoom username={username} room={room} />)
       }
